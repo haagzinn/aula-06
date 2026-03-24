@@ -1,0 +1,111 @@
+# aula-06
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Aula 06</title>
+</head>
+<body>
+    <header>
+        <h1>Aula 06</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Videos</h2>
+            <div>
+            <video autoplay muted controls width="700" src="https://videos.rockstargames.com/v4/ks18e7s9/flv/en-us-2160p.mp4">
+            </video>
+            </div>
+            <div>
+                <h3>Video YouTube</h3>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/zEeccyJSBzE?si=fbYD3doD6fWvo3NA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+        <selection>
+            <h2>Tabelas</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Idade</th>
+                        <th colspan="2">Profissão</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Jonathan</td>
+                        <td rowspan="2">31</td>
+                        <td>Professor</td>
+                        <td>Desenvolvedor</td>
+                    </tr>
+                    <tr>
+                        <td>Lucas</td>
+                        <!-- <td>31</td> -->
+                        <td>trabalhador</td>
+                        <td>Corinthiano</td>
+                    </tr>
+                </tbody>
+            </table>
+        </selection>
+        <selection>
+            <h2>Formulários</h2>
+            <form method="get" action="">
+                <fieldset>
+                    <legend>Dados Pessoais</legend>
+                    <label for="nome">Nome:</label>
+                    <input required placeholder="Escreva o nome completo" name="nome-completo" id= "nome" type="nome">
+                    <br>
+                    <label for="email">Email:</label>
+                    <input required name="email-pessoal" type="email" value="@unifebe.edu.br">
+
+                    <input type="submit">
+                    <input type="reset">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Seleção de Listas</legend>
+                    <label for="estado">Selecione seu estado</label>
+                    <select name="Estado-selecionado" id="estado">
+                        <option value="SC">Santa Catarina</option>
+                        <option value="PR">Paraná</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Qual o melhor período de estudo?</legend>
+                    <input type="radio" id="manha" name="periodo-estudo">
+                    <label for="manha">Manhã</label>
+
+                    <input type="radio" id="tarde" name="periodo-estudo">
+                    <label for="tarde">Tarde</label>
+
+                    <input type="radio" id="noite" name="periodo-estudo">
+                    <label for="noite">Noite</label>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Lista de Compras</legend>
+                    <input type="checkbox" id="cafe" name="cafe">
+                    <label for="cafe">Café</label>
+                    <br>
+                    <input type="checkbox" id="leite" name="leite">
+                    <label for="leite">Leite</label>
+                    <br>
+                    <input type="checkbox" id="acucar" name="acucar">
+                    <label for="acucar">Açucar</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Comentários</legend>
+                    <textarea name="comentario" cols="30" rows="5"></textarea>
+                </fieldset>
+            </form>
+        </selection>
+    </main>
+    <footer></footer>
+</body>
+</html>
